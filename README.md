@@ -96,19 +96,23 @@ DeepSeek задаёт окна **в UTC**, поэтому фаза и остат
 
 ## Установка
 
-### Через менеджер плагинов DSH
+### Через страницу Plugins (рекомендуется)
 
-Добавьте URL архива:
+**Plugins → Add plugin** → вставьте URL архива:
 
 ```text
 https://github.com/ShelMX/dsh-myPEAKcheck/archive/refs/heads/main.tar.gz
 ```
 
-### Через CLI
+Менеджер плагинов сам добавит пакет в профиль, включит bundle и применит его.
+Это единственный путь, который создаёт запись в `dsh.profile.bundles`; одного
+`pnpm add`/`dsh plugin add` для появления плагина недостаточно.
 
-```bash
-dsh plugin --profile desktop add \
-  https://github.com/ShelMX/dsh-myPEAKcheck/archive/refs/heads/main.tar.gz
+### Агенту DSH
+
+```text
+plugin_manager action=install_bundle
+target=https://github.com/ShelMX/dsh-myPEAKcheck/archive/refs/heads/main.tar.gz
 ```
 
 ### Локальная разработка
@@ -117,9 +121,9 @@ dsh plugin --profile desktop add \
 git clone https://github.com/ShelMX/dsh-myPEAKcheck.git
 cd dsh-myPEAKcheck
 npm test
-
-dsh plugin --profile desktop add .
 ```
+
+Затем **Plugins → Add plugin** → выберите папку репозитория.
 
 Плагин клиентский: после установки DSH подхватывает его в живом окне. Если окно уже
 было открыто и пилюля не появилась — перезапустите приложение.
