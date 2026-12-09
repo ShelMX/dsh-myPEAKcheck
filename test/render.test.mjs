@@ -99,7 +99,11 @@ test('the pill carries an accessible full reading in its tooltip', () => {
   assert.ok(marked, 'phase marker is present');
   assert.equal(marked.props['data-peak-meter'], 'offpeak');
   assert.match(marked.props.title, /Сейчас ВНЕ ПИКА/);
-  assert.match(marked.props.title, /10\.12\.2026, 04:00/);
+  assert.match(marked.props.title, /\d{2}\.\d{2}\.\d{4}, \d{2}:\d{2}/);
+  assert.match(marked.props.title, /UTC[+-]\d/);
+  assert.match(marked.props.title, /01:00–04:00 и 06:00–10:00/);
+  assert.match(marked.props.title, /api-docs\.deepseek\.com/);
+  assert.match(marked.props.title, /смена пояса не меняет тариф/);
   assert.match(marked.props['aria-label'], /Сейчас ВНЕ ПИКА/);
   assert.doesNotMatch(marked.props['aria-label'], /\n/);
 });
