@@ -55,6 +55,12 @@ test('published files include every runtime and documentation artifact', () => {
     'docs/DETAIL.md',
     'docs/SCHEDULE.md',
     'docs/ARCHITECTURE.md',
+    'docs/assets/banner.svg',
+    'docs/assets/banner.png',
+    'docs/assets/preview-dark.svg',
+    'docs/assets/preview-dark.png',
+    'docs/assets/preview-light.svg',
+    'docs/assets/preview-light.png',
   ]) {
     assert.ok(existsSync(join(root, file)), `${file} exists`);
   }

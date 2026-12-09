@@ -20,7 +20,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/preview-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="docs/assets/preview-light.svg">
-    <img alt="Схема: пилюля ВНЕ ПИКА в доке композера и подсказка с местным временем смены" src="docs/assets/preview-light.svg" width="100%">
+    <img alt="Схема: пилюля ВНЕ ПИКА в доке композера и подсказка с местным временем смены" src="docs/assets/preview-light.png" width="100%">
   </picture>
 </p>
 
