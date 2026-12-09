@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">myPEAKcheck — пиковый тариф DeepSeek в доке DeepSeek Harness</title>
+  <desc id="desc">Тёмный баннер: название плагина, описание и схема пилюли «ВНЕ ПИКА · 2 ч 14 мин до пика» в композере.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b12"/>
+      <stop offset="0.55" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#0a0f18"/>
+    </linearGradient>
+    <radialGradient id="glowGreen" cx="0" cy="0" r="1" gradientTransform="translate(150 120) scale(420 300)">
+      <stop offset="0" stop-color="#22c55e" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#22c55e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowAmber" cx="0" cy="0" r="1" gradientTransform="translate(1180 330) scale(420 320)">
+      <stop offset="0" stop-color="#eab308" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#eab308" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="peak" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22c55e"/>
+      <stop offset="1" stop-color="#eab308"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#111b2c"/>
+      <stop offset="1" stop-color="#0c1422"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#8aa4c8" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <rect width="1280" height="360" fill="url(#grid)"/>
+  <rect width="1280" height="360" fill="url(#glowGreen)"/>
+  <rect width="1280" height="360" fill="url(#glowAmber)"/>
+
+  <!-- left -->
+  <g>
+    <rect x="72" y="66" width="196" height="30" rx="15" fill="#22c55e" fill-opacity="0.10" stroke="#22c55e" stroke-opacity="0.35"/>
+    <text x="88" y="86" font-family="'SF Pro Text','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.7" fill="#7ee2a8">DSH · COMPOSER PLUGIN</text>
+
+    <text x="70" y="166" font-family="'SF Pro Display','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="66" font-weight="700" letter-spacing="-2">
+      <tspan fill="#e8eef7">my</tspan><tspan fill="url(#peak)">PEAK</tspan><tspan fill="#e8eef7">check</tspan>
+    </text>
+
+    <text x="72" y="210" font-family="'SF Pro Text','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="21" fill="#a9b8cc">Пиковый тариф DeepSeek — там, где вы смотрите расход токенов.</text>
+    <text x="72" y="238" font-family="'SF Pro Text','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15.5" fill="#71839a">Текущий режим · точный отсчёт до смены · местное время без вранья</text>
+
+    <g font-family="'SF Pro Text','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600">
+      <rect x="72" y="272" width="112" height="30" rx="15" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.10"/>
+      <text x="128" y="291" text-anchor="middle" fill="#b9c7da">UTC-based</text>
+
+      <rect x="194" y="272" width="292" height="30" rx="15" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.10"/>
+      <text x="340" y="291" text-anchor="middle" fill="#b9c7da">01:00–04:00 / 06:00–10:00 UTC</text>
+
+      <rect x="496" y="272" width="264" height="30" rx="15" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.10"/>
+      <text x="628" y="291" text-anchor="middle" fill="#b9c7da">Пн–Пт, кроме праздников КНР</text>
+    </g>
+  </g>
+
+  <!-- right: composer mock -->
+  <g filter="url(#shadow)">
+    <rect x="748" y="56" width="462" height="250" rx="20" fill="url(#card)" stroke="#243247" stroke-width="1.2"/>
+    <path d="M748 88h462" stroke="#1b2739" stroke-width="1"/>
+    <circle cx="774" cy="72" r="5" fill="#ef4444" fill-opacity="0.75"/>
+    <circle cx="792" cy="72" r="5" fill="#eab308" fill-opacity="0.75"/>
+    <circle cx="810" cy="72" r="5" fill="#22c55e" fill-opacity="0.75"/>
+    <text x="1188" y="77" text-anchor="end" font-family="'SF Pro Text','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#6f8299">DeepSeek Flash</text>
+
+    <!-- message row -->
+    <rect x="772" y="108" width="330" height="10" rx="5" fill="#223149"/>
+    <rect x="772" y="126" width="212" height="8" rx="4" fill="#1a273c"/>
+
+    <!-- dock -->
+    <rect x="770" y="154" width="418" height="128" rx="14" fill="#0a111d" stroke="#1c2a3f"/>
+    <text x="788" y="176" font-family="'SF Pro Text','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#53657d">COMPOSER DOCK</text>
+
+    <!-- activity + usage pills -->
+    <g font-family="'SF Pro Text','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#7d8ea5">
+      <text x="788" y="201">18 ходов</text>
+      <circle cx="852" cy="197" r="1.5" fill="#41526a"/>
+      <text x="860" y="201">42 tok/s</text>
+      <text x="788" y="224">1.2M токенов</text>
+      <circle cx="892" cy="220" r="1.5" fill="#41526a"/>
+      <text x="900" y="224">кэш 74%</text>
+    </g>
+
+    <!-- highlighted peak pill -->
+    <rect x="786" y="238" width="300" height="30" rx="9" fill="#22c55e" fill-opacity="0.10" stroke="#22c55e" stroke-opacity="0.35"/>
+    <g stroke="#22c55e" stroke-width="1.5" fill="none" stroke-linecap="round"><circle cx="801" cy="253" r="6"/><path d="M801 249.5v4l2 1.2"/></g>
+    <text x="814" y="258" font-family="'SF Pro Text','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="700" fill="#57d98a">ВНЕ ПИКА</text>
+    <text x="889" y="258" font-family="'SF Pro Text','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#9fb3c9">· 2 ч 14 мин до пика</text>
+
+    <text x="1188" y="258" text-anchor="end" font-family="'SF Pro Text','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11.5" fill="#5b6d84">19:46 · UTC+3</text>
+
+    <!-- input line -->
+    <rect x="770" y="292" width="300" height="1" fill="#18243a"/>
+  </g>
+
+  <!-- bottom-right caption -->
+  <text x="1210" y="340" text-anchor="end" font-family="'SF Pro Text','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11.5" fill="#4d5f76">github.com/ShelMX/dsh-myPEAKcheck</text>
+</svg>

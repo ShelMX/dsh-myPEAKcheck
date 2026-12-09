@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="t d">
+  <title id="t">myPEAKcheck — схема пилюли в доке композера</title>
+  <desc id="d">Композер DeepSeek Harness с тремя пилюлями и раскрытой подсказкой: режим, обратный отсчёт, местное время смены.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b12"/>
+      <stop offset="1" stop-color="#0b1220"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(940 90) scale(420 260)">
+      <stop offset="0" stop-color="#22c55e" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#22c55e" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#8aa4c8" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="22" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="640" fill="url(#bg)"/>
+  <rect width="1200" height="640" fill="url(#grid)"/>
+  <rect width="1200" height="640" fill="url(#glow)"/>
+
+  <g font-family="'SF Pro Text','Segoe UI','Helvetica Neue',Arial,sans-serif">
+    <text x="60" y="58" font-size="13" font-weight="700" letter-spacing="1.6" fill="#5b6d84">DSH · COMPOSER DOCK</text>
+    <text x="60" y="96" font-size="30" font-weight="700" letter-spacing="-0.6" fill="#e8eef7">Как это выглядит</text>
+    <text x="1140" y="96" text-anchor="end" font-size="12.5" fill="#5b6d84">схема · не скриншот</text>
+  </g>
+
+  <!-- composer frame -->
+  <g filter="url(#shadow)">
+    <rect x="60" y="120" width="1080" height="212" rx="20" fill="#0f1726" stroke="#243247"/>
+    <path d="M60 164h1080" stroke="#1b2739"/>
+    <circle cx="88" cy="142" r="5" fill="#ef4444" fill-opacity="0.8"/>
+    <circle cx="106" cy="142" r="5" fill="#eab308" fill-opacity="0.8"/>
+    <circle cx="124" cy="142" r="5" fill="#22c55e" fill-opacity="0.8"/>
+    <text x="1116" y="147" text-anchor="end" font-family="'SF Pro Text','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#5b6d84">DeepSeek Flash</text>
+
+    <rect x="88" y="190" width="420" height="11" rx="5.5" fill="#223149"/>
+    <rect x="88" y="210" width="286" height="9" rx="4.5" fill="#1a273c"/>
+
+    <!-- dock -->
+    <rect x="84" y="238" width="1032" height="74" rx="14" fill="#0a111d" stroke="#1c2a3f"/>
+    <g font-size="13" fill="#8ea1b8" font-family="'SF Pro Text','Segoe UI','Helvetica Neue',Arial,sans-serif">
+      <text x="106" y="280">18 ходов</text>
+      <circle cx="172" cy="276" r="1.7" fill="#41526a"/>
+      <text x="181" y="280">42 tok/s</text>
+
+      <text x="292" y="280">1.2M токенов</text>
+      <circle cx="396" cy="276" r="1.7" fill="#41526a"/>
+      <text x="405" y="280">кэш 74%</text>
+    </g>
+
+    <!-- peak pill -->
+    <rect x="510" y="261" width="360" height="30" rx="9" fill="#22c55e" fill-opacity="0.10" stroke="#22c55e" stroke-opacity="0.35"/>
+    <g stroke="#22c55e" stroke-width="1.5" fill="none" stroke-linecap="round"><circle cx="526" cy="276" r="6"/><path d="M526 272.5v4l2 1.2"/></g>
+    <text x="540" y="281" font-family="'SF Pro Text','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="700" fill="#57d98a">ВНЕ ПИКА</text>
+    <text x="622" y="281" font-family="'SF Pro Text','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#8ea1b8">· 2 ч 14 мин до пика</text>
+
+    <text x="1092" y="281" text-anchor="end" font-family="'SF Pro Text','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#5b6d84">19:46 · UTC+3</text>
+
+    <rect x="100" y="302" width="520" height="1" fill="#1b2739"/>
+  </g>
+
+  <!-- tooltip -->
+  <g filter="url(#shadow)">
+    <path d="M714 344l10-12 10 12z" fill="#111b2c" stroke="#243247" stroke-width="1"/>
+    <rect x="370" y="344" width="500" height="222" rx="14" fill="#111b2c" stroke="#243247"/>
+    <g font-family="'SF Pro Text','Segoe UI','Helvetica Neue',Arial,sans-serif">
+      <text x="394" y="378" font-size="13" font-weight="700" fill="#57d98a">ВНЕ ПИКА</text>
+      <text x="470" y="378" font-size="12" fill="#5b6d84">половинные ставки DeepSeek</text>
+
+      <text x="394" y="408" font-size="12.5" fill="#b9c7da">Смена: 10.12.2026, 04:00 (ср) — начнётся ПИК,</text>
+      <text x="394" y="430" font-size="12.5" fill="#b9c7da">через 11 ч 25 мин.</text>
+
+      <text x="394" y="462" font-size="12.5" fill="#b9c7da">Часы пик (UTC): 01:00–04:00 и 06:00–10:00,</text>
+      <text x="394" y="484" font-size="12.5" fill="#b9c7da">Пн–Пт, кроме праздников КНР.</text>
+
+      <text x="394" y="516" font-size="12.5" fill="#b9c7da">Ближайшие окна: 10.12 04:00–07:00 ·</text>
+      <text x="394" y="538" font-size="12.5" fill="#b9c7da">10.12 09:00–13:00 · 11.12 04:00–07:00.</text>
+    </g>
+    <path d="M370 558h500" stroke="#1e2a3d"/>
+    <text x="394" y="580" font-family="'SF Pro Text','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11.5" fill="#5b6d84">Europe/Moscow · UTC+3 · расчёт по UTC — пояс не меняет режим</text>
+  </g>
+
+  <!-- peak variant card -->
+  <g filter="url(#shadow)">
+    <rect x="902" y="344" width="238" height="222" rx="14" fill="#0f1726" stroke="#243247"/>
+    <text x="922" y="378" font-family="'SF Pro Text','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.2" fill="#5b6d84">В ПИКЕ</text>
+    <rect x="922" y="396" width="198" height="30" rx="9" fill="#eab308" fill-opacity="0.10" stroke="#eab308" stroke-opacity="0.4"/>
+    <g stroke="#eab308" stroke-width="1.5" fill="none" stroke-linecap="round"><circle cx="938" cy="411" r="6"/><path d="M938 407.5v4l2 1.2"/></g>
+    <text x="952" y="416" font-family="'SF Pro Text','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="700" fill="#f3c64a">ПИК</text>
+    <text x="984" y="416" font-family="'SF Pro Text','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#8ea1b8">· 1 ч 46 мин</text>
+    <text x="922" y="452" font-family="'SF Pro Text','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#b9c7da">до вне пика</text>
+    <text x="922" y="486" font-family="'SF Pro Text','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#5b6d84">Смена: 10.12, 10:00</text>
+    <text x="922" y="508" font-family="'SF Pro Text','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#5b6d84">местное время · UTC+3</text>
+  </g>
+
+  <text x="60" y="616" font-family="'SF Pro Text','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11.5" fill="#5b6d84">Пилюля живёт в conversation.composer.dock сразу после расхода токенов; значения на схеме примерные.</text>
+</svg>

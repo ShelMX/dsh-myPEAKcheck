@@ -1,0 +1,65 @@
+{
+  "name": "dsh-my-peakcheck",
+  "version": "1.0.0",
+  "description": "Пиковый и внепиковый тариф DeepSeek в доке композера DSH: текущий режим, обратный отсчёт до смены и честный UTC-расчёт.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "ShelMX",
+    "url": "https://github.com/ShelMX"
+  },
+  "homepage": "https://github.com/ShelMX/dsh-myPEAKcheck#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ShelMX/dsh-myPEAKcheck.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ShelMX/dsh-myPEAKcheck/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek",
+    "deepseek-harness",
+    "plugin",
+    "pricing",
+    "peak-hours",
+    "off-peak",
+    "tariff",
+    "composer"
+  ],
+  "engines": {
+    "node": ">=22.15"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "client.js",
+    "index.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "docs"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    },
+    "displayName": "myPEAKcheck",
+    "details": "./docs/DETAIL.md"
+  }
+}
